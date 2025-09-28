@@ -24,8 +24,9 @@ app.use('/api/contacts', contactRoutes);
 
 
 
-const PORT = process.env.PORT || 5000;
-const MONGO = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/contact_book';
+const PORT = process.env.PORT
+const MONGO = process.env.MONGO_URI;
+console.log(":MONGO_URI:", MONGO)
 
 mongoose.connect(MONGO)
   .then(()=> {
